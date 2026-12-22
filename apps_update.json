@@ -198,8 +198,8 @@
   },
   "ProxyPass": {
     "INFO": "---------- Proxy Pass: Fast & Secure Proxy ----------",
-    "version_code": 57,
-    "version_name": "57.0",
+    "version_code": 62,
+    "version_name": "62.0",
     "force_update": false,
     "play_force_update": false,
     "amazon_force_update": false,
